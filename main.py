@@ -1,3 +1,4 @@
+import math
 
 def add (a,b):
     return a + b
@@ -14,3 +15,5 @@ def divide (a,b):
 def modulus (a,b):
     return a % b
 
+def module(a,b):
+    return math.abs(a) * b
